@@ -1,4 +1,0 @@
-# Tema uno
-iwhvbxuivuyxyqwvyuivxvgqwxvgyuiqwvg
-# Tema dos 
-oooooooooooooooossssssssssssssssssjdfhhdhdhjusjj
