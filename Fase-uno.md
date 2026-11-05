@@ -1,0 +1,21 @@
+# Bases de datos 
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+kkkkkkkkkkkkkkkkkkkkkkkk
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+# Entornos de desarrollo
+1234564789
+123456789
+12345679
+1246798
+123456798
+123465987
+1234567989
+123456789
+# Programacion
+pdfnnwouigdp8fgpgb
+unsdhsdhdfbdfhdjdjqwfjudeiubcfi
+cbnbiwbofcuibhuowcfuow jwdfbnebwfcbn dhhdue eidhhduh hfdjfh9 
+wiiiwhhhdhdfg
+jfjfjfjjfjghbbrhdudiklosdmjdnh
