@@ -6,7 +6,8 @@ Para organizar y gestionar el desarrollo del proyecto hemos utilizado la platafo
 
 También hemos creado diferentes Issues para dividir el trabajo en tareas más pequeñas, identificar las actividades pendientes y realizar un seguimiento del progreso. Además, hemos utilizado la herramienta Projects para organizar las tareas y visualizar el estado en el que se encuentra cada una de ellas.
 
-Por último, hemos creado una Wiki en la que recogemos información relevante sobre el proyecto, con el objetivo de mantener toda la documentación organizada y accesible para los integrantes del equipo.
+Por último, hemos creado esta Wiki en la que recogemos información relevante sobre el proyecto, con el objetivo de mantener toda la documentación organizada y accesible para los integrantes del equipo.
+
 # Programación
 En este apartado, hemos decidido hacer cada uno su propia rama para generar nuestro propio código, luego cada quien subía su código y el que mas gustara entre los participantes seria el que escogeríamos. El código tiene que contener entrada y salida de datos, tiene que estar organizado con funciones, tiene que validar los datos de entrada y mínimo tiene que contener una repetitiva para los datos de jugadores, también haría falta un StringBuilder para guardar la plantilla al completo.    
 
