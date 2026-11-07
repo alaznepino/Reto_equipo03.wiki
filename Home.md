@@ -12,7 +12,7 @@ Bienvenido a la documentación oficial del proyecto **Consultoría E-Sport**, de
 | **Isabella Orozco** | Bases de Datos | Diseño del diagrama MER y Modelo Relacional |
 | **Unax Orcajo** | Entornos de Desarrollo | Requisitos Funcionales y No Funcionales |
 | **Alazne Pino** | Entornos de Desarrollo | Diagrama de Casos de Uso |
-| **Telmo Pablos** | Digitalización / Doc. | Documento de requisitos, Wiki y coordinación |
+| **Telmo Pablos** | Digitalización / Doc. | Wiki y coordinación |
 | **Todos** | Programación | Desarrollo de la app en consola (Java) y validaciones |
 
 ---
