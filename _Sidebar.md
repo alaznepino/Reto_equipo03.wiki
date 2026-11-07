@@ -15,7 +15,7 @@
     * Modelo Entidad-Relación (MER)
     * Modelo Relacional
   * **[03. Programación](03.-Programación)**
-    * Código Java y Validaciones
+    * Código Java
   * **[04. Organización del proyecto](04.-Organización-del-proyecto)**
     * Reparto de tareas y roles
     * Estrategia de ramas Git
