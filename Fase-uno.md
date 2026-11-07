@@ -1,6 +1,3 @@
-# Quienes somos
-Somos cuatro alumnos de Egibide Arriaga, nosotros cuatro formamos el equipo 3 y somos Telmo Pablos, Alazne Pino, Isabella Orozco y Unax Orcajo. Nuestro proyecto es lograr una aplicación en la que los equipos podrán registrar sus equipos y sus jugadores, aparte mostrara los partidos con sus resultados y sus horas. El proyecto se divide en tres fases: fase1, fase2 y fase3. Actualmente nos encontramos desarrollando la fase uno en la que hemos trabajado en GitHub, IntellIj, Visual Paradigm y documentos Google.
-
 # GitHub
 Para organizar y gestionar el desarrollo del proyecto hemos utilizado la plataforma GitHub. En primer lugar, hemos creado los repositorios necesarios para almacenar y gestionar los archivos relacionados con el proyecto.
 
