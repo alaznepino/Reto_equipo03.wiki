@@ -32,7 +32,7 @@ El repositorio está organizado por carpetas independientes para cada módulo:
 ## Índice de Navegación de la Wiki
 
 ### Fase 1
-* [01. Análisis y Requisitos](01.-Entronos-de-desarrollo)
+* [01. Entornos de desarrollo](01.-Entornos-de-desarrollo)
 * [02. Diseños de Base de Datos](02.-Diseños-de-Base-de-Datos)
-* [03. Diseño de Software](03.-Programación)
-* [04. Módulos y Desarrollo](04.-Organización-del-proyecto)
+* [03. Programación](03.-Programación)
+* [04. Organización del proyecto](04.-Organización-del-proyecto)
