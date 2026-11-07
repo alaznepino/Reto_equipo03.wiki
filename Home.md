@@ -1,5 +1,5 @@
 
-#Proyecto Consultoría E-Sport 
+# Proyecto Consultoría E-Sport 
 
 Bienvenido a la documentación oficial del proyecto **Consultoría E-Sport**, desarrollado para la gestión integral de equipos, jugadores, calendarios y resultados de competiciones eSports.
 
