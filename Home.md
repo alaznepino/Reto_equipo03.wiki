@@ -5,7 +5,7 @@ Bienvenido a la documentación oficial del proyecto **Consultoría E-Sport**, de
 
 ---
 
-## 👥 Integrantes del Equipo y Roles (Fase 1)
+## Integrantes del Equipo y Roles (Fase 1)
 
 | Nombre | Módulo Principal | Responsabilidades Principales |
 | :--- | :--- | :--- |
@@ -22,10 +22,10 @@ Bienvenido a la documentación oficial del proyecto **Consultoría E-Sport**, de
 
 El repositorio está organizado por carpetas independientes para cada módulo:
 
-* `/BasesDeDatos` — Scripts, esquemas y modelos relacionales.
+* `/BasesDeDatos` — MER y modelos relacionales.
 * `/Programacion` — Código fuente de la aplicación en Java.
-* `/EntornosDeDesarrollo` — Diagramas UML (Casos de uso, clases, secuencia).
-* `/Digitalizacion` — Documentación complementaria y análisis de IA.
+* `/EntornosDeDesarrollo` — Diagramas UML (Casos de uso, requisitos).
+* `/Digitalizacion` — Documentación complementaria.
 
 ---
 
