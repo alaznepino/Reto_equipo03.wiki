@@ -21,5 +21,3 @@
     * Estrategia de ramas Git
 
 ---
-
-* [Fase uno](Fase-uno)
